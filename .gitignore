@@ -1,0 +1,62 @@
+# Target compilation output
+target/
+build/
+dist/
+bin/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.next
+pom.xml.note
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# NetBeans IDE
+nbproject/private/
+nbbuild/
+nbdist/
+nbproject/
+nbactions.xml
+.nb-gradle/
+
+# Eclipse IDE
+.metadata/
+.classpath
+.project
+.settings/
+*.launch
+.factorypath
+
+# VSCode
+.vscode/
+
+# Operating System Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# SQLite and application runtime files
+*.db-journal
+*.db-shm
+*.db-wal
+saved_sketches/*
+!saved_sketches/.gitkeep
+database/*.db-journal
+database/*.db-shm
+database/*.db-wal
